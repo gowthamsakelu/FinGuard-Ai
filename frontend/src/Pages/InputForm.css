@@ -1,0 +1,211 @@
+.input-form-page {
+    padding-bottom: 4rem;
+}
+
+.form-header {
+    margin-bottom: 2rem;
+}
+
+.text-2xl {
+    font-size: 1.5rem;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem;
+}
+
+.text-secondary {
+    color: var(--text-secondary);
+}
+
+.flex {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.gap-2 {
+    gap: 0.5rem;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.form-section-card {
+    overflow: visible;
+}
+
+.section-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section-header h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.btn-small {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dynamic-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    background-color: var(--bg-color);
+    border-radius: var(--radius-card);
+    border: 1px solid var(--border-color);
+    transition: all 0.2s;
+}
+
+.dynamic-row:hover {
+    border-color: var(--primary-color);
+}
+
+.row-number {
+    width: 28px;
+    height: 28px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+    flex-shrink: 0;
+    margin-top: 28px;
+}
+
+.row-content {
+    flex: 1;
+}
+
+.grid-5 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+}
+
+.align-end {
+    align-items: flex-end;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.delete-btn {
+    color: var(--text-muted);
+    margin-top: 28px;
+}
+
+.delete-btn:hover {
+    color: var(--loss-color);
+    background-color: var(--loss-bg);
+}
+
+.empty-state {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 2rem;
+    font-style: italic;
+    background-color: var(--bg-color);
+    border-radius: var(--radius-card);
+    border: 1px dashed var(--border-color);
+}
+
+.toggle-container {
+    margin-bottom: 1rem;
+}
+
+.toggle-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.analyze-btn {
+    padding: 1rem 2.5rem;
+    font-size: 1.125rem;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinner {
+    animation: spin 1s linear infinite;
+}
+
+@media (max-width: 1024px) {
+
+    .grid-5,
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .row-content {
+        gap: 1rem;
+    }
+
+    .row-number {
+        margin-top: 10px;
+    }
+
+    .delete-btn {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .grid-5,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+}

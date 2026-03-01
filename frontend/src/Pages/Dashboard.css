@@ -1,0 +1,218 @@
+.dashboard-page {
+    padding-bottom: 4rem;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.flex-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.col-span-1 {
+    grid-column: span 1;
+}
+
+.col-span-3 {
+    grid-column: span 3;
+}
+
+.grid-cols-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card-title-sm {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.score-card {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, var(--bg-card), color-mix(in srgb, var(--primary-color) 5%, var(--bg-card)));
+    border: 1px solid color-mix(in srgb, var(--primary-color) 10%, var(--border-color));
+}
+
+.score-card .relative {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+}
+
+.score-value-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/* Premium Scoring Circle */
+.circular-chart {
+    filter: drop-shadow(0 0 8px color-mix(in srgb, var(--primary-color) 30%, transparent));
+}
+
+.circular-chart.primary .circle {
+    stroke: var(--primary-color);
+    stroke-linecap: round;
+    transition: stroke-dashoffset 1.5s ease-out;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    backdrop-filter: blur(4px);
+}
+
+.status-badge.low {
+    background: var(--profit-bg);
+    color: var(--profit-color);
+    border: 1px solid color-mix(in srgb, var(--profit-color) 20%, transparent);
+}
+
+.status-badge.moderate {
+    background: var(--warning-bg);
+    color: var(--warning-color);
+    border: 1px solid color-mix(in srgb, var(--warning-color) 20%, transparent);
+}
+
+.status-badge.high {
+    background: var(--loss-bg);
+    color: var(--loss-color);
+    border: 1px solid color-mix(in srgb, var(--loss-color) 20%, transparent);
+}
+
+.stat-box {
+    background-color: var(--bg-color);
+    padding: 1.25rem;
+    border-radius: var(--radius-card);
+    flex: 1;
+    min-width: 0;
+    word-break: break-word;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-box:hover {
+    background-color: color-mix(in srgb, var(--primary-color) 2%, var(--bg-color));
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--primary-color) 20%, var(--border-color));
+}
+
+.stat-box.loss-border {
+    border-left: 4px solid var(--loss-color);
+}
+
+.stat-box.profit-border {
+    border-left: 4px solid var(--profit-color);
+}
+
+.action-item {
+    display: flex;
+    gap: 1.25rem;
+    padding: 1.25rem;
+    background-color: color-mix(in srgb, var(--text-primary) 2%, var(--bg-card));
+    border-radius: var(--radius-card);
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.action-item:hover {
+    background-color: var(--bg-card);
+    transform: translateX(6px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 20px -10px color-mix(in srgb, var(--primary-color) 15%, transparent);
+}
+
+.action-bullet {
+    width: 32px;
+    height: 32px;
+    background-color: color-mix(in srgb, var(--primary-color) 10%, transparent);
+    color: var(--primary-color);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.highlight-box {
+    padding: 1.25rem 1.75rem;
+    border-radius: var(--radius-card);
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.highlight-box.profit {
+    background: linear-gradient(135deg, var(--profit-bg), transparent);
+    border-color: color-mix(in srgb, var(--profit-color) 10%, transparent);
+}
+
+.highlight-box.primary {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--primary-color) 10%, transparent), transparent);
+    border-color: color-mix(in srgb, var(--primary-color) 10%, transparent);
+}
+
+/* Interactive Charts */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+    stroke: var(--border-color);
+    stroke-opacity: 0.5;
+}
+
+.recharts-default-tooltip {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    box-shadow: var(--card-shadow-hover) !important;
+    backdrop-filter: blur(8px);
+}
+
+@media (max-width: 1024px) {
+    .grid-cols-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .col-span-3 {
+        grid-column: auto;
+    }
+}

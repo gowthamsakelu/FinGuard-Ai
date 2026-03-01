@@ -1,0 +1,85 @@
+.risk-analytics-page {
+    padding-bottom: 4rem;
+}
+
+.risk-card {
+    background-color: var(--bg-card);
+    border-radius: var(--radius-card);
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+}
+
+.risk-card:hover {
+    box-shadow: var(--card-shadow-hover);
+    border-color: var(--border-color-hover, var(--border-color));
+}
+
+.risk-level-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    gap: 0.5rem;
+}
+
+.risk-level-badge.critical {
+    background-color: var(--loss-bg);
+    color: var(--loss-color);
+    border: 1px solid color-mix(in srgb, var(--loss-color) 40%, transparent);
+}
+
+.risk-level-badge.moderate {
+    background-color: var(--warning-bg);
+    color: var(--warning-color);
+    border: 1px solid color-mix(in srgb, var(--warning-color) 40%, transparent);
+}
+
+.risk-level-badge.low {
+    background-color: var(--profit-bg);
+    color: var(--profit-color);
+    border: 1px solid color-mix(in srgb, var(--profit-color) 40%, transparent);
+}
+
+.scenario-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.scenario-box {
+    padding: 1.25rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-color);
+}
+
+.mitigation-panel {
+    border-left: 4px solid var(--primary-color);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--primary-color) 8%, transparent), transparent);
+}
+
+.mitigation-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.mitigation-item:last-child {
+    border-bottom: none;
+}
+
+.mitigation-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: color-mix(in srgb, var(--primary-color) 15%, transparent);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
