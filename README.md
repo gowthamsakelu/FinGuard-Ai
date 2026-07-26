@@ -3,7 +3,7 @@
 AI-Powered Financial Intelligence & Investment Analyzer
 A comprehensive financial management system with AI-driven insights, debt strategy optimization, investment growth simulation, and stock/share prediction.
 
-🏆 Overview
+🏆 Overview!
 
 FinGuard AI is a next-generation financial intelligence system that empowers users to:
 
