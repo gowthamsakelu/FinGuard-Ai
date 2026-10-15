@@ -230,10 +230,9 @@ python main_test.py
 
 Frontend (to be developed) will connect via API endpoints to display all modules interactively.
 
-👥 Team
 
-Gowtham Sakelu – Team Lead
 
-ishdeep singh
+
+
 
 ✅ FinGuard AI is a fully functional, explainable, GPU-ready financial intelligence system, now with Investments + Withdrawal Analyzer + Stock Prediction, ready for hackathon demonstration.
